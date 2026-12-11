@@ -1,3 +1,5 @@
 Hello Git.
 Line 1 enjoy
 This is hte second line.
+third line
+thirdline added in feature-1
